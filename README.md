@@ -14,7 +14,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kiwi-6464/smartschool-combined"><img src="https://raw.githubusercontent.com/Kiwi-6464/smartschool-combined/4d8f44115b5446c6683f6f6279992d2d70b8a330/assets/screenshots/hero.png" alt="Smartschool Combined"></a>
+      <a href="https://github.com/Kiwi-6464/smartschool-combined"><img src="https://raw.githubusercontent.com/Kiwi-6464/smartschool-combined/946aad34ae1c09800a033b658f3e8273e4cf5d40/assets/screenshots/hero.png" alt="Smartschool Combined"></a>
       <h3><a href="https://github.com/Kiwi-6464/smartschool-combined">Smartschool Combined</a></h3>
       <p>Smartschool, but better: themes, games and player cards built from your grades. Free for Microsoft Edge.</p>
       <p><a href="https://microsoftedge.microsoft.com/addons/detail/smartschool-combined/lihijfpblolldifpiokeaohbdfcnmdhe">Install</a> · <a href="https://kiwi-6464.github.io/">Demo site</a></p>
